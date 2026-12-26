@@ -1,4 +1,8 @@
-# Hello, I'm Promise Godwin👋
+# Hello, I'm Promise Godwin 👋
+
+I'm a growing software engineer, actively developing my skills through hands-on projects.
+
+Spent the past few months learning Python, and I've realised that the best way to grow is to build real things, make mistakes, solve problems, and learn along the way.
 
 <!--
 **promisegw20/promisegw20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
